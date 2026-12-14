@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Website & Support Guide
+    url: https://haloa.cc/zh-hans/apps/haloa/support/
+    about: Read installation instructions, fan helper approval steps, and FAQs.
+  - name: Privacy Policy
+    url: https://haloa.cc/zh-hans/apps/haloa/privacy/
+    about: View Haloa Tool's privacy policy.
+  - name: Direct Email Support
+    url: mailto:hello@haloa.cc
+    about: Contact the developer directly for private logs or installer assistance.

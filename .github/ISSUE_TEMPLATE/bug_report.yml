@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report a bug, UI glitch, or fan/sensor issue in Haloa Tool
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Haloa Tool! Please avoid pasting sensitive passwords or private files.
+  - type: input
+    id: app_version
+    attributes:
+      label: Haloa Tool Version
+      description: Found in Settings → About & Feedback
+      placeholder: e.g. 1.0 (1.0.3)
+    validations:
+      required: true
+  - type: input
+    id: macos_version
+    attributes:
+      label: macOS Version & Mac Model
+      placeholder: e.g. macOS 15.3 / MacBook Pro M3 Pro 14-inch
+    validations:
+      required: true
+  - type: dropdown
+    id: fan_helper
+    attributes:
+      label: Fan Control Helper Enabled?
+      options:
+        - Not enabled (monitoring only)
+        - Enabled and approved in System Settings
+        - Not applicable (fanless Mac)
+        - Unsure
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots / Additional Context
+      description: Drag and drop redacted screenshots if helpful.
