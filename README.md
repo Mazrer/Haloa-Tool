@@ -28,7 +28,7 @@ English | [简体中文](README.zh-CN.md)
 
 Instead of running three separate menu bar tools for an animated CPU runner, hardware sensors/fans, and app memory cleanup, **Haloa Tool** brings them together in a clean native SwiftUI interface—completely **free**, with **no subscriptions, no ads, and no telemetry**.
 
-> **Interactive Preview on the Web:** Try the browser-based desktop and menu bar simulation directly on the [Haloa Tool Official Page](https://haloa.cc/zh-hans/apps/haloa/) before installing. *(Note: the current macOS app UI is in Simplified Chinese; an English localization is planned—see [Language Note](#language-note).)*
+> **Interactive Preview on the Web:** Try the browser-based desktop and menu bar simulation directly on the [Haloa Tool Official Page](https://haloa.cc/zh-hans/apps/haloa/) before installing. **Haloa Tool supports instant switching between English, Simplified Chinese (`简体中文`), and Traditional Chinese (`繁體中文`) right inside General Settings.**
 
 ---
 
@@ -65,7 +65,21 @@ Instead of running three separate menu bar tools for an animated CPU runner, har
 
 - **Top 10 Resource Consumers:** Quickly spot memory-heavy or CPU-heavy apps, batch-quit idle clutter, and shield critical apps with a **Protected Apps** list.
 - **Smart Cache Reclaim:** One-click reclaim of purgeable memory caches without touching your personal files or closing open apps.
-- **Native macOS Settings:** Configure appearance (`Light` / `Dark` / `System`), Launch at Login, Dock icon visibility, sampling interval, and menu bar items.
+- **Native macOS Settings:** Configure appearance (`Light` / `Dark` / `System`), **UI language (`English` / `简体中文` / `繁體中文` / `Follow System`)**, Launch at Login, Dock icon visibility, sampling interval, and menu bar items.
+
+---
+
+## Multi-Language Interface
+
+Switch instantly between **English**, **Traditional Chinese (`繁體中文`)**, and **Simplified Chinese (`简体中文`)** in **Settings → General → Language**—no restart required.
+
+<p align="center">
+  <img src="assets/showcase-en.png" alt="Haloa Tool English Interface" width="96%" />
+</p>
+
+<p align="center">
+  <img src="assets/showcase-zh-hant.png" alt="Haloa Tool Traditional Chinese Interface" width="96%" />
+</p>
 
 ---
 
@@ -80,10 +94,9 @@ Instead of running three separate menu bar tools for an animated CPU runner, har
 
 ---
 
-## Language Note
+## Language Support
 
-- The macOS application UI is currently built in **Simplified Chinese (`zh-Hans`)**.
-- English UI localization and an English web landing page at `haloa.cc/en/apps/haloa/` are on the roadmap. Feel free to leave feedback or upvote localization priority in [Issues](https://github.com/Mazrer/Haloa-Tool/issues).
+Haloa Tool supports **English**, **Simplified Chinese (`简体中文`)**, and **Traditional Chinese (`繁體中文`)** with instant switching in **General Settings** (plus automatic **Follow System** detection). Feedback or additional localization requests are welcome in [Issues](https://github.com/Mazrer/Haloa-Tool/issues).
 
 ---
 

@@ -57,7 +57,21 @@
 
 - **前 10 高占用应用管理**：按内存或 CPU 排序查看主要进程归属合并结果，支持多选退出闲置应用与**受保护应用**防误关名单。
 - **智能清理缓存**：尝试回收系统可丢弃内存缓存，不删除任何个人文件，也不强制退出应用。
-- **原生 macOS 设置中心**：支持外观模式切换、登录启动、隐藏 Dock 图标与采样间隔自定义。
+- **原生 macOS 设置中心**：支持外观模式切换、**多语言即时切换（跟随系统 / 简体中文 / 繁體中文 / English）**、登录启动、隐藏 Dock 图标与采样间隔自定义。
+
+---
+
+## 多语言支持（简体中文 / 繁體中文 / English）
+
+可在「**设置 → 通用设置 → 语言**」中一键即时切换 **简体中文**、**繁體中文** 与 **English**（默认跟随系统语言），无需重启软件即可实时生效：
+
+<p align="center">
+  <img src="assets/showcase-zh-hant.png" alt="Haloa Tool 繁體中文介面" width="96%" />
+</p>
+
+<p align="center">
+  <img src="assets/showcase-en.png" alt="Haloa Tool English Interface" width="96%" />
+</p>
 
 ---
 
